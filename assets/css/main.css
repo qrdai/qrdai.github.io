@@ -45,8 +45,7 @@
   /* Text colors, darkened from the palette for contrast on white (WCAG ratio in comments) */
   --color-background: #ffffff;
   --color-text: #1c2026;            /* 16.4:1 */
-  --color-heading: #1f2733;         /* 15.0:1 */
-  --color-strong: #0b0d10;          /* 19.4:1, darker than --color-text so bold stands out */
+  --color-heading: #0b0d10;         /* 19.4:1, darker than --color-text so headings and bold stand out */
   --color-muted: #5b6472;           /* 6.0:1 */
   --color-link: #34598a;            /* 7.1:1, dark shade of --blue-300 */
   --color-link-hover: #22426b;      /* 10.2:1 */
@@ -408,7 +407,7 @@ button {
 
 .content strong,
 .content b {
-  color: var(--color-strong);
+  color: var(--color-heading);
   -webkit-text-stroke-width: var(--strong-stroke-width);
 }
 
@@ -489,6 +488,7 @@ button {
 .pub__title {
   color: var(--color-heading);
   font-weight: 700;
+  -webkit-text-stroke-width: var(--strong-stroke-width);
 }
 
 .pub__links {
