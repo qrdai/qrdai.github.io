@@ -24,6 +24,7 @@
 
   /* Palatino has no medium weight, so a thin outline in the text color thickens its fine strokes. */
   --text-stroke-width: 0.05px;
+  --strong-stroke-width: 0.25px;    /* extra outline on bold text, which has no heavier face */
   --line-height-tight: 1.25;
 
   /* Palette */
@@ -45,6 +46,7 @@
   --color-background: #ffffff;
   --color-text: #1c2026;            /* 16.4:1 */
   --color-heading: #1f2733;         /* 15.0:1 */
+  --color-strong: #0b0d10;          /* 19.4:1, darker than --color-text so bold stands out */
   --color-muted: #5b6472;           /* 6.0:1 */
   --color-link: #34598a;            /* 7.1:1, dark shade of --blue-300 */
   --color-link-hover: #22426b;      /* 10.2:1 */
@@ -406,7 +408,8 @@ button {
 
 .content strong,
 .content b {
-  color: var(--color-heading);
+  color: var(--color-strong);
+  -webkit-text-stroke-width: var(--strong-stroke-width);
 }
 
 /* News */
