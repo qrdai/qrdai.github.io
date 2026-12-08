@@ -22,8 +22,6 @@
   --font-size-icons-compact: 1.35rem;
   --line-height: 1.45;
 
-  /* Palatino has no face heavier than bold, so a thin outline in the text color makes bold text slightly heavier. */
-  --strong-stroke-width: 0.08px;
   --line-height-tight: 1.25;
 
   /* Palette */
@@ -44,7 +42,7 @@
   /* Text colors, darkened from the palette for contrast on white (WCAG ratio in comments) */
   --color-background: #ffffff;
   --color-text: #2a2f36;            /* 13.5:1 */
-  --color-heading: #0b0d10;         /* 19.4:1, darker than --color-text so headings and bold stand out */
+  --color-heading: #1f2733;         /* 15.0:1 */
   --color-muted: #5b6472;           /* 6.0:1 */
   --color-link: #34598a;            /* 7.1:1, dark shade of --blue-300 */
   --color-link-hover: #22426b;      /* 10.2:1 */
@@ -406,7 +404,6 @@ button {
 .content strong,
 .content b {
   color: var(--color-heading);
-  -webkit-text-stroke-width: var(--strong-stroke-width);
 }
 
 /* News */
@@ -486,7 +483,6 @@ button {
 .pub__title {
   color: var(--color-heading);
   font-weight: 700;
-  -webkit-text-stroke-width: var(--strong-stroke-width);
 }
 
 .pub__links {
