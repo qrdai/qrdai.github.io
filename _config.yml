@@ -23,6 +23,11 @@ author:
 cv: "/files/cv_qrdai.pdf"
 favicon: "/images/favicon/uchicago-whiteborder.png"
 
+# Sites whose design inspired this one, credited as stars at the bottom right of the page.
+design_credits:
+  - name: "Lifan Yuan"
+    url: "https://lifan-yuan.github.io/"
+
 # Number of news items shown before the "Show more" toggle.
 news_visible: 6
 

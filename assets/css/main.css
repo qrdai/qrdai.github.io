@@ -23,7 +23,7 @@
   --line-height: 1.45;
 
   /* Palatino has no medium weight, so a thin outline in the text color thickens its fine strokes. */
-  --text-stroke-width: 0.4px;
+  --text-stroke-width: 0.35px;
   --line-height-tight: 1.25;
 
   /* Palette */
@@ -521,6 +521,19 @@ button {
   font-style: normal;
   font-weight: 700;
   font-size: var(--font-size-small);
+}
+
+/* Design credit at the bottom right */
+
+.site-credit {
+  margin: 2.5rem 0 1.5rem;
+  color: var(--color-muted);
+  font-size: var(--font-size-small);
+  text-align: right;
+}
+
+.site-credit a {
+  text-decoration: none;
 }
 
 /* Visitor map */

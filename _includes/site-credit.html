@@ -1,0 +1,7 @@
+{%- comment -%} Credits the sites listed in site.design_credits, one linked star each. {%- endcomment -%}
+{%- if site.design_credits and site.design_credits.size > 0 %}
+<footer class="site-credit">
+  <b>Website design</b>:
+  {%- for credit in site.design_credits %} <a href="{{ credit.url }}" title="{{ credit.name }}" aria-label="Design inspired by {{ credit.name }}">&#10025;</a>{% endfor %}
+</footer>
+{%- endif %}
