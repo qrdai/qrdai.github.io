@@ -501,6 +501,7 @@ button {
 .pub__venue {
   color: var(--color-muted);
   font-style: italic;
+  font-weight: 700;
 }
 
 .pub__highlight {

@@ -26,8 +26,8 @@ My research aims to make language-centered AI **generalize better**. In this pro
 
 ## Teaching {#teaching}
 
-- *Winter 2026*: Teaching Assistant, [Natural Language Processing](https://uchicago-nlp-course.github.io/), The University of Chicago
-- *Fall 2024*: Teaching Assistant, Introduction to Computer Systems, Fudan University
+- **Teaching Assistant** [Natural Language Processing](https://uchicago-nlp-course.github.io/), The University of Chicago, Winter 2026
+- **Teaching Assistant** Introduction to Computer Systems, Fudan University, Fall 2024
 
 ## Academic Services {#services}
 
