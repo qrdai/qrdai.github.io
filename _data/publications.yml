@@ -38,6 +38,7 @@
   authors: "Mingxuan Li, Qirun Dai, Heran Wang, and Chenhao Tan"
   venue: "EMNLP 2026"
   year: 2026
+  selected: true
   links:
     - name: Paper
       url: "https://arxiv.org/abs/2608.29118"
@@ -52,8 +53,6 @@
   links:
     - name: Paper
       url: "https://proceedings.iclr.cc/paper_files/paper/2026/hash/a50aa557c4be35aa2bf13a471601e23f-Abstract-Conference.html"
-    - name: Code
-      url: "https://github.com/AniketVashishtha/Executable_Counterfactuals"
     - name: Data
       url: "https://huggingface.co/datasets/Raidriar-Dai/executable-counterfactuals"
 

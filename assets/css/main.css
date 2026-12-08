@@ -473,22 +473,16 @@ button {
   margin-bottom: 0.85em;
 }
 
-.pub__header {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  gap: 0.2rem 0.6rem;
-}
-
 .pub__title {
   color: var(--color-heading);
   font-weight: 700;
 }
 
 .pub__links {
-  display: inline-flex;
+  display: flex;
   flex-wrap: wrap;
   gap: 0.35rem;
+  margin-top: 0.3rem;
 }
 
 .pub__link {

@@ -2,16 +2,14 @@
 {%- assign pub = include.pub -%}
 {%- capture bold_name %}<b>{{ site.author.name }}</b>{% endcapture -%}
 <li class="pub">
-  <div class="pub__header">
-    <span class="pub__title">{{ pub.title }}</span>
-    {%- if pub.links %}
-    <span class="pub__links">
-      {%- for link in pub.links %}
-      <a class="pub__link" href="{{ link.url }}">{{ link.name }}</a>
-      {%- endfor %}
-    </span>
-    {%- endif %}
-  </div>
+  <div class="pub__title">{{ pub.title }}</div>
   <div class="pub__authors">{{ pub.authors | escape | replace: site.author.name, bold_name }}</div>
   <div class="pub__venue">{{ pub.venue }}{% if pub.highlight %} <span class="pub__highlight">{{ pub.highlight }}</span>{% endif %}</div>
+  {%- if pub.links %}
+  <div class="pub__links">
+    {%- for link in pub.links %}
+    <a class="pub__link" href="{{ link.url }}">{{ link.name }}</a>
+    {%- endfor %}
+  </div>
+  {%- endif %}
 </li>
