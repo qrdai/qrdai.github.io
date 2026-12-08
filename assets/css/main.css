@@ -21,6 +21,9 @@
   --font-size-button: 0.8rem;
   --font-size-icons-compact: 1.35rem;
   --line-height: 1.45;
+
+  /* Palatino has no medium weight, so a thin outline in the text color thickens its fine strokes. */
+  --text-stroke-width: 0.1px;
   --line-height-tight: 1.25;
 
   /* Palette */
@@ -89,6 +92,7 @@ body {
   color: var(--color-text);
   font-family: var(--font-serif);
   line-height: var(--line-height);
+  -webkit-text-stroke-width: var(--text-stroke-width);
   overflow-wrap: break-word;
 }
 
