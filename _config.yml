@@ -1,6 +1,6 @@
 # Site settings. Jekyll does not reload this file during `jekyll serve`; restart the server after editing it.
 
-title: "Qirun Dai 戴琪润"
+title: "Qirun Dai"   # browser tab title; the sidebar shows author.name and author.native_name
 description: "CS PhD Student at UChicago"
 url: "https://qrdai.github.io"
 baseurl: ""
