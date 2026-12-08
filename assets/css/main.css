@@ -24,7 +24,7 @@
 
   /* Palatino has no medium weight, so a thin outline in the text color thickens its fine strokes. */
   --text-stroke-width: 0.05px;
-  --strong-stroke-width: 0.25px;    /* extra outline on bold text, which has no heavier face */
+  --strong-stroke-width: 0.15px;    /* extra outline on bold text, which has no heavier face */
   --line-height-tight: 1.25;
 
   /* Palette */
