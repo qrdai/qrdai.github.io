@@ -24,7 +24,7 @@ cv: "/files/cv_qrdai.pdf"
 favicon: "/images/favicon/uchicago-whiteborder.png"
 
 # Number of news items shown before the "Show more" toggle.
-news_visible: 8
+news_visible: 6
 
 # Visitor map at the end of the home page, from https://mapmyvisitors.com/ .
 # Register the site there, then copy the value of `d=` from the embed code into `id`,

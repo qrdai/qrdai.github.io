@@ -2,29 +2,21 @@
 # are shown; the rest go behind a "Show more" toggle.
 # Style: say what happened, then add one or two short sentences on the most important point.
 
-- date: "Oct 2026"
+- date: "Dec 2026"
   text: >-
-    Our [survey of data attribution](https://hal.science/hal-05230469v1/document) is accepted to the
-    Journal of Artificial Intelligence Research (JAIR). It organizes the field around three questions:
-    which model behavior to attribute, which training entities to attribute it to, and how to measure
-    their influence.
+    Attending NeurIPS 2026 in Atlanta to present our Spotlight paper,
+    [UniCo](https://arxiv.org/abs/2605.24873).
 
 - date: "Oct 2026"
   text: >-
-    Received the Lambda Research Grant.
+    Received a $2,000 Lambda Research Grant.
 
 - date: "Sep 2026"
   text: >-
     [Towards a Universal Causal Reasoner](https://arxiv.org/abs/2605.24873) is accepted to NeurIPS 2026
-    as a **Spotlight**. We build UniCo, a data generation framework that covers 18 causal query types
-    across Pearl's Causal Ladder. Models trained on UniCo data reason better about causality and also
-    give more faithful reasoning traces in medical, legal, and tabular tasks.
-
-- date: "Sep 2026"
-  text: >-
-    [CausaLab](https://arxiv.org/abs/2605.26029) is accepted as an **Oral** at the Verify-Agents
-    Workshop at NeurIPS 2026. In this interactive causal discovery environment, LLM agents often
-    predict outcomes correctly without recovering the causal mechanism behind them.
+    as a **Spotlight**. We build UniCo, a generalizable data generation framework for causality-centered
+    training, which enables LLMs to internalize a causal mindset towards faithful and consistent reasoning
+    in the real world.
 
 - date: "Aug 2026"
   text: >-
@@ -35,11 +27,16 @@
 
 - date: "Aug 2026"
   text: >-
-    Received the Tinker Research Grant from Thinking Machines Lab.
+    Received a $5,000 Tinker Research Grant from Thinking Machines Lab.
 
 - date: "May 2026"
   text: >-
-    Received the Modal for Academics Compute Grant.
+    Received a $10,000 Modal for Academics Compute Grant.
+
+- date: "Apr 2026"
+  text: >-
+    Attended Midwest Speech and Language Days (MSLD) 2026 at UIUC to present
+    [UniCo](https://arxiv.org/abs/2605.24873).
 
 - date: "Jan 2026"
   text: >-
