@@ -40,7 +40,7 @@
 
   /* Text colors, darkened from the palette for contrast on white (WCAG ratio in comments) */
   --color-background: #ffffff;
-  --color-text: #2a2f36;            /* 13.5:1 */
+  --color-text: #1c2026;            /* 16.4:1 */
   --color-heading: #1f2733;         /* 15.0:1 */
   --color-muted: #5b6472;           /* 6.0:1 */
   --color-link: #34598a;            /* 7.1:1, dark shade of --blue-300 */
