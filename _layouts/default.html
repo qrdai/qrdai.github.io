@@ -6,9 +6,9 @@
   {% seo %}
   <link rel="icon" type="image/png" href="{{ site.favicon | relative_url }}">
   <link rel="apple-touch-icon" href="{{ site.favicon | relative_url }}">
-  <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}?v={{ site.time | date: '%s' }}">
   <noscript><style>.pub-tabs__nav { display: none; } .pub-tabs__panel[hidden] { display: block; }</style></noscript>
-  <script src="{{ '/assets/js/main.js' | relative_url }}" defer></script>
+  <script src="{{ '/assets/js/main.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
 </head>
 <body>
   {% include masthead.html %}
