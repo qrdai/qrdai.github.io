@@ -1,27 +1,13 @@
-# The following is the order of the links in the header of the website.
-#
-# Changing the order here will adjust the order and you can also add additional
-# links. Removing a link prevents it from showing in the header, but does not
-# prevent it from being included in the site.
-
-main:
-  - title: "Publications"
-    url: /publications/
-
-  # - title: "Talks"
-  #   url: /talks/    
-
-  - title: "Teaching & Services"
-    url: /teaching/    
-    
-  # - title: "Portfolio"
-  #   url: /portfolio/
-        
-  # - title: "Blog Posts"
-  #   url: /year-archive/
-    
-  - title: "CV"
-    url: /files/cv_qrdai.pdf
-    
-  # - title: "Guide"
-  #   url: /markdown/
+# Links in the top navigation bar, from left to right.
+- title: About Me
+  url: /#about-me
+- title: News
+  url: /#news
+- title: Publications
+  url: /#publications
+- title: Teaching
+  url: /#teaching
+- title: Services
+  url: /#services
+- title: CV
+  url: /files/cv_qrdai.pdf

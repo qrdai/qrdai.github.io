@@ -1,0 +1,77 @@
+# News items, newest first. `text` is Markdown. The first `news_visible` items (see _config.yml)
+# are shown; the rest go behind a "Show more" toggle.
+# Style: say what happened, then add one or two short sentences on the most important point.
+
+- date: "Oct 2026"
+  text: >-
+    Our [survey of data attribution](https://hal.science/hal-05230469v1/document) is accepted to the
+    Journal of Artificial Intelligence Research (JAIR). It organizes the field around three questions:
+    which model behavior to attribute, which training entities to attribute it to, and how to measure
+    their influence.
+
+- date: "Oct 2026"
+  text: >-
+    Received the Lambda Research Grant.
+
+- date: "Sep 2026"
+  text: >-
+    [Towards a Universal Causal Reasoner](https://arxiv.org/abs/2605.24873) is accepted to NeurIPS 2026
+    as a **Spotlight**. We build UniCo, a data generation framework that covers 18 causal query types
+    across Pearl's Causal Ladder. Models trained on UniCo data reason better about causality and also
+    give more faithful reasoning traces in medical, legal, and tabular tasks.
+
+- date: "Sep 2026"
+  text: >-
+    [CausaLab](https://arxiv.org/abs/2605.26029) is accepted as an **Oral** at the Verify-Agents
+    Workshop at NeurIPS 2026. In this interactive causal discovery environment, LLM agents often
+    predict outcomes correctly without recovering the causal mechanism behind them.
+
+- date: "Aug 2026"
+  text: >-
+    [Emergent Misalignment Is Not Magical](https://arxiv.org/abs/2608.29118) is accepted to EMNLP 2026.
+    We show that emergent misalignment is a predictable, data-dependent form of generalization: the
+    closer an evaluation prompt is to the training data in the base model's representation space, the
+    more misaligned behavior it elicits.
+
+- date: "Aug 2026"
+  text: >-
+    Received the Tinker Research Grant from Thinking Machines Lab.
+
+- date: "May 2026"
+  text: >-
+    Received the Modal for Academics Compute Grant.
+
+- date: "Jan 2026"
+  text: >-
+    [Executable Counterfactuals](https://proceedings.iclr.cc/paper_files/paper/2026/hash/a50aa557c4be35aa2bf13a471601e23f-Abstract-Conference.html)
+    is accepted to ICLR 2026. Existing evaluations of counterfactual reasoning often skip the abduction
+    step; we make all three steps explicit and verifiable through code. We find that reinforcement
+    learning, unlike supervised finetuning, generalizes from code to counterfactual math problems.
+
+- date: "Dec 2025"
+  text: >-
+    Attended NeurIPS 2025 and presented
+    [GRAPE](https://proceedings.neurips.cc/paper_files/paper/2025/hash/cea04322465ad2f261f08e5b47ba9e7a-Abstract-Conference.html)
+    (Spotlight) and Executable Counterfactuals (FoRLM Workshop).
+
+- date: "Sep 2025"
+  text: >-
+    Started my CS PhD at the University of Chicago, advised by Prof. Chenhao Tan, as a member of the
+    [CHAI lab](https://chicagohai.github.io/).
+
+- date: "Sep 2025"
+  text: >-
+    [BIDS](https://aclanthology.org/2025.findings-emnlp.373/) is accepted to Findings of EMNLP 2025,
+    [GRAPE](https://proceedings.neurips.cc/paper_files/paper/2025/hash/cea04322465ad2f261f08e5b47ba9e7a-Abstract-Conference.html)
+    to NeurIPS 2025 as a **Spotlight**, and Executable Counterfactuals to the FoRLM Workshop at NeurIPS 2025. GRAPE finetunes a model on the responses that the model itself
+    finds most likely, and improves over distilling from the strongest model by up to 13.8 absolute points.
+
+- date: "Jun 2025"
+  text: >-
+    Graduated from Fudan University with a Bachelor's degree in Artificial Intelligence.
+
+- date: "Apr 2025"
+  text: >-
+    Attended ICLR 2025 and presented [BIDS](https://arxiv.org/abs/2501.12147) at the 2nd DATA-FM
+    Workshop. We find that influence-based data selection favors tasks with intrinsically larger
+    influence, and BIDS corrects this bias to train models with balanced capabilities.

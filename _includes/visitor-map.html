@@ -1,0 +1,7 @@
+{%- comment -%} MapMyVisitors widget; shown only when site.visitor_map.id is set in _config.yml. {%- endcomment -%}
+{%- assign map = site.visitor_map -%}
+{%- if map.id and map.id != "" %}
+<div class="visitor-map">
+  <script type="text/javascript" id="mapmyvisitors" src="https://mapmyvisitors.com/map.js?d={{ map.id | strip }}{% if map.options and map.options != '' %}&amp;{{ map.options | replace: '&', '&amp;' }}{% endif %}"></script>
+</div>
+{%- endif %}

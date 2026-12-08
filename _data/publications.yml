@@ -1,0 +1,96 @@
+# Publications, newest first. The CV (files/cv_qrdai.pdf) is the source of truth.
+#
+# Fields:
+#   title      (required) paper title
+#   authors    (required) author list as in the CV; mark equal contribution with * and equal advising with †.
+#              The site owner's name (site.author.name) is set in bold automatically.
+#   venue      (required) short venue name with year, e.g. "NeurIPS 2026"
+#   year       (required) year used to group the "All" tab
+#   preprint   true for papers without a peer-reviewed venue; they are listed under "Preprints"
+#   highlight  optional award or presentation type shown after the venue, e.g. "Spotlight" or "Oral"
+#   selected   true to also show the paper in the "Selected" tab
+#   links      list of {name, url} buttons, e.g. Paper, Code, Data
+
+- title: "Towards a Universal Causal Reasoner"
+  authors: "Qirun Dai*, Xiao Liu*, Jiawei Zhang*, Dylan Zhang, Hao Peng, and Chenhao Tan"
+  venue: "NeurIPS 2026"
+  year: 2026
+  highlight: "Spotlight"
+  selected: true
+  links:
+    - name: Paper
+      url: "https://arxiv.org/abs/2605.24873"
+    - name: Code
+      url: "https://github.com/ChicagoHAI/UniCo"
+
+- title: "CausaLab: A Scalable Environment for Interactive Causal Discovery Toward AI Scientists"
+  authors: "Junlin Yang*, Dylan Zhang*, Xiangchen Song, Qirun Dai, Xiao Liu, Yuen Chen, Aniket Vashishtha, Jing Shi, Chenhao Tan, and Hao Peng"
+  venue: "Verify-Agents Workshop at NeurIPS 2026"
+  year: 2026
+  highlight: "Oral"
+  links:
+    - name: Paper
+      url: "https://arxiv.org/abs/2605.26029"
+    - name: Code
+      url: "https://github.com/DylanZSZ/CausaLab-Benchmark"
+
+- title: "Emergent Misalignment Is Not Magical"
+  authors: "Mingxuan Li, Qirun Dai, Heran Wang, and Chenhao Tan"
+  venue: "EMNLP 2026"
+  year: 2026
+  links:
+    - name: Paper
+      url: "https://arxiv.org/abs/2608.29118"
+    - name: Code
+      url: "https://github.com/ChicagoHAI/em-not-magical"
+
+- title: "Executable Counterfactuals: Improving LLMs’ Causal Reasoning Through Code"
+  authors: "Aniket Vashishtha*, Qirun Dai*, Hongyuan Mei, Amit Sharma†, Chenhao Tan†, and Hao Peng†"
+  venue: "ICLR 2026"
+  year: 2026
+  selected: true
+  links:
+    - name: Paper
+      url: "https://proceedings.iclr.cc/paper_files/paper/2026/hash/a50aa557c4be35aa2bf13a471601e23f-Abstract-Conference.html"
+    - name: Code
+      url: "https://github.com/AniketVashishtha/Executable_Counterfactuals"
+    - name: Data
+      url: "https://huggingface.co/datasets/Raidriar-Dai/executable-counterfactuals"
+
+- title: "A Survey of Data Attribution: Methods, Applications, and Evaluation in the Era of Generative AI"
+  authors: "Junwei Deng*, Yuzheng Hu*, Pingbang Hu*, Ting-Wei Li*, Shixuan Liu*, Jiachen T. Wang, Dan Ley, Qirun Dai, Benhao Huang, Jin Huang, Cathy Jiao, Hoang Anh Just, Yijun Pan, Jingyan Shen, Yiwen Tu, Weiyi Wang, Xinhe Wang, Shichang Zhang, Shiyuan Zhang, Ruoxi Jia, Himabindu Lakkaraju, Hao Peng, Weijing Tang, Chenyan Xiong, Jieyu Zhao, Hanghang Tong, Han Zhao, and Jiaqi W. Ma"
+  venue: "JAIR 2026"
+  year: 2026
+  links:
+    - name: Paper
+      url: "https://hal.science/hal-05230469v1/document"
+
+- title: "The Best Instruction-Tuning Data are Those That Fit"
+  authors: "Dylan Zhang, Qirun Dai, and Hao Peng"
+  venue: "NeurIPS 2025"
+  year: 2025
+  highlight: "Spotlight"
+  selected: true
+  links:
+    - name: Paper
+      url: "https://proceedings.neurips.cc/paper_files/paper/2025/hash/cea04322465ad2f261f08e5b47ba9e7a-Abstract-Conference.html"
+
+- title: "Improving Influence-based Instruction Tuning Data Selection for Balanced Learning of Diverse Capabilities"
+  authors: "Qirun Dai, Dylan Zhang, Jiaqi W. Ma, and Hao Peng"
+  venue: "Findings of EMNLP 2025"
+  year: 2025
+  selected: true
+  links:
+    - name: Paper
+      url: "https://aclanthology.org/2025.findings-emnlp.373/"
+
+- title: "Demonstration Distillation for Efficient In-Context Learning"
+  authors: "Tong Chen, Qirun Dai, Zhijie Deng, and Dequan Wang"
+  venue: "Preprint 2024"
+  year: 2024
+  preprint: true
+  links:
+    - name: Paper
+      url: "https://openreview.net/forum?id=Y8DClN5ODu"
+    - name: Code
+      url: "https://github.com/CTDancer/DGS_Demonstration-Distillation"

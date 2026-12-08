@@ -1,0 +1,18 @@
+{%- comment -%} Renders _data/news.yml: the first site.news_visible items, then the rest behind a toggle. {%- endcomment -%}
+{%- assign visible = site.news_visible | default: 8 -%}
+{%- assign items = site.data.news -%}
+<ul class="news">
+  {%- for item in items limit: visible %}
+  <li><em>{{ item.date }}</em>: {{ item.text | markdownify | remove: '<p>' | remove: '</p>' | strip }}</li>
+  {%- endfor %}
+</ul>
+{%- if items.size > visible %}
+<details class="news-more">
+  <summary><span class="news-more__closed">Show more</span><span class="news-more__open">Show less</span></summary>
+  <ul class="news">
+    {%- for item in items offset: visible %}
+    <li><em>{{ item.date }}</em>: {{ item.text | markdownify | remove: '<p>' | remove: '</p>' | strip }}</li>
+    {%- endfor %}
+  </ul>
+</details>
+{%- endif %}

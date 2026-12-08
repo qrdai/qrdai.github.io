@@ -1,0 +1,41 @@
+{%- comment -%}
+Renders _data/publications.yml as two tabs: "Selected" (entries with selected: true) and
+"All" (peer-reviewed entries grouped by year, then preprints). The tabs are switched by assets/js/main.js.
+{%- endcomment -%}
+{%- assign pubs = site.data.publications -%}
+{%- assign selected = pubs | where: "selected", true -%}
+{%- assign reviewed = pubs | where_exp: "pub", "pub.preprint != true" -%}
+{%- assign preprints = pubs | where: "preprint", true -%}
+{%- assign years = reviewed | group_by: "year" -%}
+<div class="pub-tabs">
+  <div class="pub-tabs__nav" role="tablist" aria-label="Publication lists">
+    <button class="pub-tabs__tab" type="button" role="tab" id="tab-papers-selected" aria-controls="papers-selected" aria-selected="true">Selected</button>
+    <button class="pub-tabs__tab" type="button" role="tab" id="tab-papers-all" aria-controls="papers-all" aria-selected="false" tabindex="-1">All</button>
+  </div>
+  <p class="pub-note">* equal contribution, † equal advising. Full list on <a href="{{ site.author.googlescholar }}">Google Scholar</a>.</p>
+  <div class="pub-tabs__panel" role="tabpanel" id="papers-selected" aria-labelledby="tab-papers-selected">
+    <ul class="pub-list">
+      {%- for pub in selected %}
+      {% include publication.html pub=pub %}
+      {%- endfor %}
+    </ul>
+  </div>
+  <div class="pub-tabs__panel" role="tabpanel" id="papers-all" aria-labelledby="tab-papers-all" hidden>
+    {%- for group in years %}
+    <h3 class="pub-group">{{ group.name }}</h3>
+    <ul class="pub-list">
+      {%- for pub in group.items %}
+      {% include publication.html pub=pub %}
+      {%- endfor %}
+    </ul>
+    {%- endfor %}
+    {%- if preprints.size > 0 %}
+    <h3 class="pub-group">Preprints</h3>
+    <ul class="pub-list">
+      {%- for pub in preprints %}
+      {% include publication.html pub=pub %}
+      {%- endfor %}
+    </ul>
+    {%- endif %}
+  </div>
+</div>

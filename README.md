@@ -1,75 +1,65 @@
-# Academic Pages
-**Academic Pages is a Github Pages template for academic websites.**
+# qrdai.github.io
 
-# Getting Started
+Source of Qirun Dai's personal website, <https://qrdai.github.io/>. It is a single page built by GitHub Pages' default Jekyll build (Jekyll 3.10, whitelisted plugins only) from the `master` branch.
 
-1. Register a GitHub account if you don't have one and confirm your e-mail (required!)
-1. Click the "Use this template" button in the top right.
-1. On the "New repository" page, enter your repository name as "[your GitHub username].github.io", which will also be your website's URL.
-1. Set site-wide configuration and add your content.
-1. Upload any files (like PDFs, .zip files, etc.) to the `files/` directory. They will appear at https://[your GitHub username].github.io/files/example.pdf.
-1. Check status by going to the repository settings, in the "GitHub pages" section
-1. (Optional) Use the Jupyter notebooks or python scripts in the `markdown_generator` folder to generate markdown files for publications and talks from a TSV file.
+## How the site is organized
 
-See more info at https://academicpages.github.io/
+| Path | Content |
+| --- | --- |
+| `index.md` | The home page: About Me, Research Interests, Teaching, and Academic Services are written here in Markdown. |
+| `_data/news.yml` | News items, newest first. |
+| `_data/publications.yml` | Publications, newest first. The field list is at the top of the file. |
+| `_data/navigation.yml` | Links in the top navigation bar. |
+| `_config.yml` | Sidebar profile (name, photo, bio, links), number of visible news items, visitor map. |
+| `_layouts/default.html`, `_includes/` | Page skeleton, sidebar, navigation bar, and the news, publication, and visitor-map templates. |
+| `assets/css/main.css` | The only stylesheet. Fonts, sizes, colors, and layout widths are variables at its top. |
+| `assets/js/main.js` | Switches the "Selected" and "All" publication tabs. |
+| `files/cv_qrdai.pdf` | The CV, linked from the navigation bar. |
+| `redirects/` | Old URLs (`/about/`, `/publications/`, `/teaching/`) that now redirect to sections of the home page. |
 
-## Running locally
+## Add a news item
 
-When you are initially working your website, it is very useful to be able to preview the changes locally before pushing them to GitHub. To work locally you will need to:
+Add an entry at the top of `_data/news.yml`:
 
-1. Clone the repository and made updates as detailed above.
-1. Make sure you have ruby-dev, bundler, and nodejs installed
-    
-    On most Linux distribution and [Windows Subsystem Linux](https://learn.microsoft.com/en-us/windows/wsl/about) the command is:
-    ```bash
-    sudo apt install ruby-dev ruby-bundler nodejs
-    ```
-    On MacOS the commands are:
-    ```bash
-    brew install ruby
-    brew install node
-    gem install bundler
-    ```
-1. Run `bundle install` to install ruby dependencies. If you get errors, delete Gemfile.lock and try again.
-1. Run `jekyll serve -l -H localhost` to generate the HTML and serve it from `localhost:4000` the local server will automatically rebuild and refresh the pages on change.
-
-If you are running on Linux it may be necessary to install some additional dependencies prior to being able to run locally: `sudo apt install build-essential gcc make`
-
-## Using Docker
-
-Working from a different OS, or just want to avoid installing dependencies? You can use the provided `Dockerfile` to build a container that will run the site for you if you have [Docker](https://www.docker.com/) installed.
-
-Start by build the container:
-
-```bash
-docker build -t jekyll-site .
+```yaml
+- date: "Dec 2026"
+  text: >-
+    [Paper Title](https://arxiv.org/abs/xxxx.xxxxx) is accepted to Some Venue 2027. One or two sentences on the key finding.
 ```
 
-Next, run the container:
-```bash
-docker run -p 4000:4000 --rm -v $(pwd):/usr/src/app jekyll-site
+The first 8 items are shown; older ones move behind the "Show more" toggle. Change `news_visible` in `_config.yml` to show more or fewer.
+
+## Add a publication
+
+Add an entry to `_data/publications.yml` in date order:
+
+```yaml
+- title: "Paper Title"
+  authors: "First Author*, Qirun Dai*, and Last Author"
+  venue: "ICLR 2027"
+  year: 2027
+  highlight: "Oral"        # optional
+  selected: true           # optional: also list it under "Selected"
+  links:
+    - name: Paper
+      url: "https://arxiv.org/abs/xxxx.xxxxx"
+    - name: Code
+      url: "https://github.com/..."
 ```
 
-# Maintenance
+"Qirun Dai" is set in bold automatically. The "All" tab groups peer-reviewed papers by `year`; entries with `preprint: true` are listed under "Preprints".
 
-Bug reports and feature requests to the template should be [submitted via GitHub](https://github.com/academicpages/academicpages.github.io/issues/new/choose). For questions concerning how to style the template, please feel free to start a [new discussion on GitHub](https://github.com/academicpages/academicpages.github.io/discussions).
+## Visitor map
 
-This repository was forked (then detached) by [Stuart Geiger](https://github.com/staeiou) from the [Minimal Mistakes Jekyll Theme](https://mmistakes.github.io/minimal-mistakes/), which is © 2016 Michael Rose and released under the MIT License (see LICENSE.md). It is currently being maintained by [Robert Zupko](https://github.com/rjzupkoii) and additional maintainers would be welcomed.
+The map at the end of the page comes from [MapMyVisitors](https://mapmyvisitors.com/) and is hidden until it is configured. Register the site there, then copy the value of `d=` from the embed code into `visitor_map.id` in `_config.yml`, and the remaining query parameters of the embed code into `visitor_map.options`.
 
-## Bugfixes and enhancements
+## Preview locally
 
-If you have bugfixes and enhancements that you would like to submit as a pull request, you will need to [fork](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo) this repository as opposed to using it as a template. This will also allow you to [synchronize your copy](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/syncing-a-fork) of template to your fork as well.
+Install Ruby 3.3 and Bundler, then run from the repository root:
 
-Unfortunately, one logistical issue with a template theme like Academic Pages that makes it a little tricky to get bug fixes and updates to the core theme. If you use this template and customize it, you will probably get merge conflicts if you attempt to synchronize. If you want to save your various .yml configuration files and markdown files, you can delete the repository and fork it again. Or you can manually patch.
+```sh
+bundle install
+bundle exec jekyll serve
+```
 
----
-<div align="center">
-    
-![pages-build-deployment](https://github.com/academicpages/academicpages.github.io/actions/workflows/pages/pages-build-deployment/badge.svg)
-[![GitHub contributors](https://img.shields.io/github/contributors/academicpages/academicpages.github.io.svg)](https://github.com/academicpages/academicpages.github.io/graphs/contributors)
-[![GitHub release](https://img.shields.io/github/v/release/academicpages/academicpages.github.io)](https://github.com/academicpages/academicpages.github.io/releases/latest)
-[![GitHub license](https://img.shields.io/github/license/academicpages/academicpages.github.io?color=blue)](https://github.com/academicpages/academicpages.github.io/blob/master/LICENSE)
-
-[![GitHub stars](https://img.shields.io/github/stars/academicpages/academicpages.github.io)](https://github.com/academicpages/academicpages.github.io)
-[![GitHub forks](https://img.shields.io/github/forks/academicpages/academicpages.github.io)](https://github.com/academicpages/academicpages.github.io/fork)
-</div>
+Open <http://localhost:4000/>. The `github-pages` gem in the `Gemfile` reproduces the GitHub Pages build, so a page that builds locally also builds on GitHub. Restart the server after editing `_config.yml`.
