@@ -6,7 +6,7 @@ Source of Qirun Dai's personal website, <https://qrdai.github.io/>. It is a sing
 
 | Path | Content |
 | --- | --- |
-| `index.md` | The home page: About Me, Research Interests, Teaching, and Academic Services are written here in Markdown. |
+| `index.md` | The home page: About Me, Research Interests, and Teaching and Services are written here in Markdown. |
 | `_data/news.yml` | News items, newest first. |
 | `_data/publications.yml` | Publications, newest first. The field list is at the top of the file. |
 | `_data/navigation.yml` | Links in the top navigation bar. |

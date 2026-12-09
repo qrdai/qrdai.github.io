@@ -24,14 +24,12 @@ My research aims to make language-centered AI **generalize better**. In this pro
 
 {% include publications.html %}
 
-## Teaching {#teaching}
+## Teaching and Services {#teaching}
 
-- **Teaching Assistant** [Natural Language Processing](https://uchicago-nlp-course.github.io/), The University of Chicago, Winter 2026
-- **Teaching Assistant** Introduction to Computer Systems, Fudan University, Fall 2024
-
-## Academic Services {#services}
-
-- **Conference reviewing**: ICML (2025), ACL Rolling Review (2026)
-- **Workshop reviewing**: [AI Forecasting](https://forecasting-workshop.github.io/) @ ICML (2026), [DATA-FM](https://data-fm-iclr2026.github.io/) @ ICLR (2026)
+- **Teaching Assistant**<br>
+  [Natural Language Processing](https://uchicago-nlp-course.github.io/), The University of Chicago (Winter 2026)<br>
+  Introduction to Computer Systems, Fudan University (Fall 2024)
+- **Conference Reviewing**<br>
+  ACL Rolling Review 2026, [AI Forecasting](https://forecasting-workshop.github.io/) @ ICML 2026, [DATA-FM](https://data-fm-iclr2026.github.io/) @ ICLR 2026, ICML 2025
 
 {% include visitor-map.html %}
