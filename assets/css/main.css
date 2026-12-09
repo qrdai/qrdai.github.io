@@ -23,6 +23,7 @@
   --line-height: 1.45;
 
   --line-height-tight: 1.25;
+  --entry-gap: 0.7em;
 
   /* Palette */
   --blue-100: #c8d4e9;
@@ -405,6 +406,17 @@ button {
 .content strong,
 .content b {
   color: var(--color-heading);
+}
+
+/* Unbulleted entries: a bold role with its items on the lines below */
+
+.content ul.entries {
+  padding-left: 0;
+  list-style: none;
+}
+
+.content ul.entries li {
+  margin-bottom: var(--entry-gap);
 }
 
 /* News */
