@@ -27,6 +27,7 @@
 
   --line-height-tight: 1.25;
   --entry-gap: 0.7em;
+  --entry-rows-offset: 0.25em;      /* space between a role and its bulleted rows */
 
   /* Palette */
   --blue-100: #c8d4e9;
@@ -411,19 +412,24 @@ button {
   color: var(--color-heading);
 }
 
-/* Unbulleted entries: a bold role with its items on the lines below */
+/* Entries: an unbulleted bold role with its rows as bullets below */
 
 .content ul.entries {
   padding-left: 0;
   list-style: none;
 }
 
-.content ul.entries li {
+.content ul.entries > li {
   margin-bottom: var(--entry-gap);
 }
 
-.content ul.entries li > strong:first-child {
+.content ul.entries > li > strong:first-child {
   font-size: var(--font-size-entry-title);
+}
+
+.content ul.entries ul {
+  margin: var(--entry-rows-offset) 0 0;
+  list-style: disc;
 }
 
 /* News */
