@@ -27,6 +27,8 @@ favicon: "/images/favicon/uchicago-whiteborder.png"
 design_credits:
   - name: "Lifan Yuan"
     url: "https://lifan-yuan.github.io/"
+  - name: "Xiao Liu"
+    url: "https://xxxiaol.github.io/"
 
 # Number of news items shown before the "Show more" toggle.
 news_visible: 6
