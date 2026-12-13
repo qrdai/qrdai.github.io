@@ -500,16 +500,16 @@ button {
 .pub__links {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.45rem;
+  gap: 0.4rem;
   margin-top: 0.35rem;
 }
 
 .pub__link {
-  padding: 0.05em 0.7em;
+  padding: 0 0.45em;
   border: 1px solid var(--blue-200);
   border-radius: var(--radius);
   font-size: var(--font-size-button);
-  line-height: 1.5;
+  line-height: 1.3;
 }
 
 .pub__link:hover {
