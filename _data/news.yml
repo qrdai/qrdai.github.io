@@ -40,7 +40,7 @@
 
 - date: "Jan 2026"
   text: >-
-    [Executable Counterfactuals](https://proceedings.iclr.cc/paper_files/paper/2026/hash/a50aa557c4be35aa2bf13a471601e23f-Abstract-Conference.html)
+    [Executable Counterfactuals](https://arxiv.org/abs/2510.01539)
     is accepted to ICLR 2026. Existing evaluations of counterfactual reasoning often skip the abduction
     step; we make all three steps explicit and verifiable through code. We find that reinforcement
     learning, unlike supervised finetuning, generalizes from code to counterfactual math problems.
@@ -48,7 +48,7 @@
 - date: "Dec 2025"
   text: >-
     Attended NeurIPS 2025 and presented
-    [GRAPE](https://proceedings.neurips.cc/paper_files/paper/2025/hash/cea04322465ad2f261f08e5b47ba9e7a-Abstract-Conference.html)
+    [GRAPE](https://arxiv.org/abs/2502.04194)
     (Spotlight) and Executable Counterfactuals (FoRLM Workshop).
 
 - date: "Sep 2025"
@@ -58,8 +58,8 @@
 
 - date: "Sep 2025"
   text: >-
-    [BIDS](https://aclanthology.org/2025.findings-emnlp.373/) is accepted to Findings of EMNLP 2025,
-    [GRAPE](https://proceedings.neurips.cc/paper_files/paper/2025/hash/cea04322465ad2f261f08e5b47ba9e7a-Abstract-Conference.html)
+    [BIDS](https://arxiv.org/abs/2501.12147) is accepted to Findings of EMNLP 2025,
+    [GRAPE](https://arxiv.org/abs/2502.04194)
     to NeurIPS 2025 as a **Spotlight**, and Executable Counterfactuals to the FoRLM Workshop at NeurIPS 2025. GRAPE finetunes a model on the responses that the model itself
     finds most likely, and improves over distilling from the strongest model by up to 13.8 absolute points.
 

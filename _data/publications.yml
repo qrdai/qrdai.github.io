@@ -52,7 +52,7 @@
   selected: true
   links:
     - name: Paper
-      url: "https://proceedings.iclr.cc/paper_files/paper/2026/hash/a50aa557c4be35aa2bf13a471601e23f-Abstract-Conference.html"
+      url: "https://arxiv.org/abs/2510.01539"
     - name: Data
       url: "https://huggingface.co/datasets/Raidriar-Dai/executable-counterfactuals"
 
@@ -72,7 +72,7 @@
   selected: true
   links:
     - name: Paper
-      url: "https://proceedings.neurips.cc/paper_files/paper/2025/hash/cea04322465ad2f261f08e5b47ba9e7a-Abstract-Conference.html"
+      url: "https://arxiv.org/abs/2502.04194"
 
 - title: "Improving Influence-based Instruction Tuning Data Selection for Balanced Learning of Diverse Capabilities"
   authors: "Qirun Dai, Dylan Zhang, Jiaqi W. Ma, and Hao Peng"
@@ -81,7 +81,7 @@
   selected: true
   links:
     - name: Paper
-      url: "https://aclanthology.org/2025.findings-emnlp.373/"
+      url: "https://arxiv.org/abs/2501.12147"
 
 - title: "Demonstration Distillation for Efficient In-Context Learning"
   authors: "Tong Chen, Qirun Dai, Zhijie Deng, and Dequan Wang"
