@@ -1,11 +1,7 @@
 # Links in the top navigation bar, from left to right.
 - title: About Me
   url: /#about-me
-- title: News
-  url: /#news
 - title: Publications
   url: /#publications
-- title: Teaching and Services
-  url: /#teaching
 - title: CV
   url: /files/cv_qrdai.pdf
