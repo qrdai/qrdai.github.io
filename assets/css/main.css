@@ -15,10 +15,11 @@
   --font-size-root: 100%;
   --font-size-root-wide: 106.25%;
   --font-size-h2: 1.5rem;
-  --font-size-h3: 1.28rem;
-  --font-size-entry-title: 1.15rem;
-  --font-size-venue: 1.06rem;
-  --font-size-highlight: 0.98rem;    /* Spotlight / Oral label next to a venue */ /* paper titles and the bold roles under Teaching and Services */
+  --font-size-h3: 1.2rem;            /* year labels in the All tab of Publications */
+  --font-size-pub-title: 1.08rem;
+  --font-size-venue: 1rem;
+  --font-size-highlight: 0.92rem;    /* Spotlight / Oral label next to a venue */
+  --font-size-entry-title: 1.15rem;  /* the bold roles under Teaching and Services */
   --font-size-name: 1.4rem;
   --font-size-small: 0.92rem;
   --font-size-button: 0.9rem;
@@ -501,7 +502,7 @@ button {
 
 .pub__title {
   color: var(--color-heading);
-  font-size: var(--font-size-entry-title);
+  font-size: var(--font-size-pub-title);
   font-weight: 700;
 }
 
