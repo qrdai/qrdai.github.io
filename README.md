@@ -51,7 +51,7 @@ Add an entry to `_data/publications.yml` in date order:
 
 ## Visitor map
 
-The map at the end of the page comes from [MapMyVisitors](https://mapmyvisitors.com/) and is hidden until it is configured. Register the site there, then copy the value of `d=` from the embed code into `visitor_map.id` in `_config.yml`, and the remaining query parameters of the embed code into `visitor_map.options`.
+The map at the end of the page comes from [MapMyVisitors](https://mapmyvisitors.com/) and is hidden until it is configured. Register the site there, choosing the Map Counter, then copy the value of `d=` from the embed code into `visitor_map.id` in `_config.yml`. `visitor_map.options` is already set to the monthly view (`t=m`): the map shows the past month's pageviews with its dates.
 
 ## Preview locally
 

@@ -34,12 +34,13 @@ design_credits:
 news_visible: 6
 
 # Visitor map at the end of the home page, from https://mapmyvisitors.com/ .
-# Register the site there, then copy the value of `d=` from the embed code into `id`,
-# and the remaining query parameters of the embed code into `options`.
+# Register the site there ("Map Counter"), then copy the value of `d=` from the embed code into `id`.
 # The map is hidden while `id` is empty.
+# In `options`, `t=m` is the monthly view: the past month's pageviews with its dates
+# (`t=tt` shows the total instead, `t=n` no label); `w=a` fits the map to its container.
 visitor_map:
   id: ""
-  options: "cl=ffffff&w=a"
+  options: "cl=ffffff&w=a&t=m"
 
 # Build settings (GitHub Pages: Jekyll 3.10 with whitelisted plugins only)
 markdown: kramdown

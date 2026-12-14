@@ -67,6 +67,7 @@
   --masthead-height: 3.25rem;
   --avatar-size-compact: 4.75rem;
   --avatar-max-size: 12rem;
+  --visitor-map-width: 300px;
   --radius: 4px;
 }
 
@@ -559,10 +560,9 @@ button {
 
 /* Visitor map */
 
+/* The widget sizes its map to the width of this container. */
 .visitor-map {
-  display: flex;
-  justify-content: center;
+  width: var(--visitor-map-width);
   max-width: 100%;
   margin: 2.5rem auto 0;
-  overflow: hidden;
 }
