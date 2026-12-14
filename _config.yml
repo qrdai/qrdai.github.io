@@ -39,7 +39,7 @@ news_visible: 6
 # In `options`, `t=m` is the monthly view: the past month's pageviews with its dates
 # (`t=tt` shows the total instead, `t=n` no label); `w=a` fits the map to its container.
 visitor_map:
-  id: ""
+  id: "XvDnpqMymdfYBPQXYLsqr_Np0zuJ1aCQclN48mlpB7g"
   options: "cl=ffffff&w=a&t=m"
 
 # Build settings (GitHub Pages: Jekyll 3.10 with whitelisted plugins only)
