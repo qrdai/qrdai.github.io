@@ -4,7 +4,11 @@
     <img class="profile__avatar" src="{{ author.avatar | relative_url }}" alt="Photo of {{ author.name }}" width="400" height="400">
     <div class="profile__text">
       <p class="profile__name">{{ author.name }} <span lang="zh-CN">{{ author.native_name }}</span></p>
-      <p class="profile__bio">{{ author.bio }}</p>
+      <p class="profile__bio">
+        {%- for phrase in author.bio %}
+        <span class="profile__bio-phrase">{{ phrase }}</span>
+        {%- endfor %}
+      </p>
     </div>
   </div>
   <ul class="profile__links">

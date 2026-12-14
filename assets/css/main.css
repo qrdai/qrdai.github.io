@@ -281,6 +281,11 @@ button {
   color: var(--color-muted);
 }
 
+/* A phrase stays on one line when it fits, so the bio wraps between phrases, not inside them. */
+.profile__bio-phrase {
+  display: inline-block;
+}
+
 .profile__links {
   display: flex;
   flex-wrap: wrap;
