@@ -1,10 +1,13 @@
-{%- comment -%} One publication entry. Parameter: pub (an item of _data/publications.yml). {%- endcomment -%}
+{%- comment -%}
+One publication entry. Parameter: pub (an item of _data/publications.yml).
+The venue line lists pub.venue, then each pub.also_at venue after a semicolon.
+{%- endcomment -%}
 {%- assign pub = include.pub -%}
 {%- capture bold_name %}<b>{{ site.author.name }}</b>{% endcapture -%}
 <li class="pub">
   <div class="pub__title">{{ pub.title }}</div>
   <div class="pub__authors">{{ pub.authors | escape | replace: site.author.name, bold_name }}</div>
-  <div class="pub__venue">{{ pub.venue }}{% if pub.highlight %} <span class="pub__highlight">{{ pub.highlight }}</span>{% endif %}</div>
+  <div class="pub__venue">{% include venue.html venue=pub.venue highlight=pub.highlight %}{% for other in pub.also_at %}; {% include venue.html venue=other.venue highlight=other.highlight %}{% endfor %}</div>
   {%- if pub.links %}
   <div class="pub__links">
     {%- for link in pub.links %}

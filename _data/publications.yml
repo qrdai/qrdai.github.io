@@ -8,8 +8,23 @@
 #   year       (required) year used to group the "All" tab
 #   preprint   true for papers without a peer-reviewed venue; they are listed under "Preprints"
 #   highlight  optional award or presentation type shown after the venue, e.g. "Spotlight" or "Oral"
+#   also_at    optional list of other venues of the same paper, each {venue, highlight}, shown after the main
+#              venue on the same line, e.g. a workshop version that was an Oral
 #   selected   true to also show the paper in the "Selected" tab
 #   links      list of {name, url} buttons, e.g. Paper, Code, Data
+
+- title: "CausaLab: A Scalable Environment for Interactive Causal Discovery Toward AI Scientists"
+  authors: "Junlin Yang*, Dylan Zhang*, Xiangchen Song, Qirun Dai, Xiao Liu, Yuen Chen, Aniket Vashishtha, Jing Shi, Chenhao Tan, and Hao Peng"
+  venue: "ICLR 2027"
+  year: 2027
+  also_at:
+    - venue: "Verify-Agents Workshop at NeurIPS 2026"
+      highlight: "Oral"
+  links:
+    - name: Paper
+      url: "https://arxiv.org/abs/2605.26029"
+    - name: Code
+      url: "https://github.com/DylanZSZ/CausaLab-Benchmark"
 
 - title: "Towards a Universal Causal Reasoner"
   authors: "Qirun Dai*, Xiao Liu*, Jiawei Zhang*, Dylan Zhang, Hao Peng, and Chenhao Tan"
@@ -22,17 +37,6 @@
       url: "https://arxiv.org/abs/2605.24873"
     - name: Code
       url: "https://github.com/ChicagoHAI/UniCo"
-
-- title: "CausaLab: A Scalable Environment for Interactive Causal Discovery Toward AI Scientists"
-  authors: "Junlin Yang*, Dylan Zhang*, Xiangchen Song, Qirun Dai, Xiao Liu, Yuen Chen, Aniket Vashishtha, Jing Shi, Chenhao Tan, and Hao Peng"
-  venue: "Verify-Agents Workshop at NeurIPS 2026"
-  year: 2026
-  highlight: "Oral"
-  links:
-    - name: Paper
-      url: "https://arxiv.org/abs/2605.26029"
-    - name: Code
-      url: "https://github.com/DylanZSZ/CausaLab-Benchmark"
 
 - title: "Emergent Misalignment Is Not Magical"
   authors: "Mingxuan Li, Qirun Dai, Heran Wang, and Chenhao Tan"

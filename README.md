@@ -39,6 +39,9 @@ Add an entry to `_data/publications.yml` in date order:
   venue: "ICLR 2027"
   year: 2027
   highlight: "Oral"        # optional
+  also_at:                 # optional: other venues of the same paper, shown after `venue`
+    - venue: "Some Workshop at NeurIPS 2026"
+      highlight: "Oral"    # optional
   selected: true           # optional: also list it under "Selected"
   links:
     - name: Paper
@@ -47,7 +50,7 @@ Add an entry to `_data/publications.yml` in date order:
       url: "https://github.com/..."
 ```
 
-"Qirun Dai" is set in bold automatically. The "All" tab groups peer-reviewed papers by `year`; entries with `preprint: true` are listed under "Preprints".
+"Qirun Dai" is set in bold automatically. The "All" tab groups peer-reviewed papers by `year`; entries with `preprint: true` are listed under "Preprints". The venues in `also_at` follow the main venue on the same line, separated by a semicolon, e.g. `ICLR 2027; Verify-Agents Workshop at NeurIPS 2026 Oral`.
 
 ## Visitor map
 
