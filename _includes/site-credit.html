@@ -9,5 +9,5 @@
     {%- for credit in site.design_credits %} <a href="{{ credit.url }}" title="{{ credit.name }}" aria-label="Design inspired by {{ credit.name }}">&#10025;</a>{% endfor %}
   </div>
   {%- endif %}
-  <div><b>Last updated</b>: {{ site.time | date: "%B %-d, %Y" }}</div>
+  <div><b>Last updated</b>: {{ site.time | date: "%b %-d, %Y" }}</div>
 </footer>

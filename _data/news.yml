@@ -5,8 +5,9 @@
 - date: "Dec 2026"
   text: >-
     [CausaLab](https://arxiv.org/abs/2605.26029) is accepted to ICLR 2027. It is a scalable environment
-    for testing whether LLM agents can perform interactive causal discovery. We find that strong agents
-    can solve the task without recovering the underlying causal mechanism.
+    for interactive causal discovery by LLM agents. We find a persistent gap between prediction and
+    mechanism recovery: strong agents can solve the task without recovering the underlying causal
+    mechanism.
 
 - date: "Dec 2026"
   text: >-
