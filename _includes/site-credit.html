@@ -1,7 +1,13 @@
-{%- comment -%} Credits the sites listed in site.design_credits, one linked star each. {%- endcomment -%}
-{%- if site.design_credits and site.design_credits.size > 0 %}
+{%- comment -%}
+  Footer at the bottom right: one linked star for each site in site.design_credits, then the date of the
+  build ("Last updated"), which changes on every push. _config.yml sets the timezone of site.time.
+{%- endcomment %}
 <footer class="site-credit">
-  <b>Website design</b>:
-  {%- for credit in site.design_credits %} <a href="{{ credit.url }}" title="{{ credit.name }}" aria-label="Design inspired by {{ credit.name }}">&#10025;</a>{% endfor %}
+  {%- if site.design_credits and site.design_credits.size > 0 %}
+  <div>
+    <b>Website design</b>:
+    {%- for credit in site.design_credits %} <a href="{{ credit.url }}" title="{{ credit.name }}" aria-label="Design inspired by {{ credit.name }}">&#10025;</a>{% endfor %}
+  </div>
+  {%- endif %}
+  <div><b>Last updated</b>: {{ site.time | date: "%B %-d, %Y" }}</div>
 </footer>
-{%- endif %}

@@ -6,6 +6,8 @@ url: "https://qrdai.github.io"
 baseurl: ""
 repository: "qrdai/qrdai.github.io"
 lang: en
+# GitHub Pages builds in UTC; this makes the "Last updated" date at the bottom of the page a Chicago date.
+timezone: America/Chicago
 
 # Sidebar profile. Leave a field empty to hide its link.
 author:
@@ -35,7 +37,7 @@ design_credits:
     url: "https://xxxiaol.github.io/"
 
 # Number of news items shown before the "Show more" toggle.
-news_visible: 6
+news_visible: 7
 
 # Visitor map at the end of the home page, from https://mapmyvisitors.com/ .
 # Register the site there ("Map Counter"), then copy the value of `d=` from the embed code into `id`.

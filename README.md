@@ -17,6 +17,8 @@ Source of Qirun Dai's personal website, <https://qrdai.github.io/>. It is a sing
 | `files/cv_qrdai.pdf` | The CV, linked from the navigation bar. |
 | `redirects/` | Old URLs (`/about/`, `/publications/`, `/teaching/`) that now redirect to sections of the home page. |
 
+The "Last updated" date at the bottom of the page is the date of the latest build in Chicago time (`timezone` in `_config.yml`), so it changes on every push.
+
 ## Add a news item
 
 Add an entry at the top of `_data/news.yml`:
@@ -27,7 +29,7 @@ Add an entry at the top of `_data/news.yml`:
     [Paper Title](https://arxiv.org/abs/xxxx.xxxxx) is accepted to Some Venue 2027. One or two sentences on the key finding.
 ```
 
-The first 8 items are shown; older ones move behind the "Show more" toggle. Change `news_visible` in `_config.yml` to show more or fewer.
+The first 7 items are shown; older ones move behind the "Show more" toggle. Change `news_visible` in `_config.yml` to show more or fewer.
 
 ## Add a publication
 
